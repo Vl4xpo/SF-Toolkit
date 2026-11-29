@@ -1,0 +1,16 @@
+fecha,host,cpu,memoria,swap,disco_max,servicios_caidos,eventos_criticos,estado
+2026-11-28 20:54:58,srv-linux,1,21,0,18,0,0,OK
+2026-11-28 21:30:23,srv-linux,1,22,0,18,0,0,ALERTA
+2026-11-28 21:33:39,srv-linux,1,22,0,18,0,0,OK
+2026-11-28 21:34:39,srv-linux,1,22,0,18,0,0,OK
+2026-11-28 21:58:48,srv-linux,0,22,0,18,0,0,OK
+2026-11-28 22:03:18,srv-linux,0,21,0,18,0,0,OK
+2026-11-28 22:04:33,srv-linux,1,22,0,18,0,0,OK
+2026-11-28 22:04:58,srv-linux,1,22,0,18,0,1,CRITICO
+2026-11-28 22:06:38,srv-linux,0,22,0,18,0,0,OK
+2026-11-28 22:07:19,srv-linux,1,22,0,18,0,1,CRITICO
+2026-11-28 22:09:19,srv-linux,0,22,0,18,0,0,OK
+2026-11-28 22:09:54,srv-linux,1,22,0,18,0,1,CRITICO
+2026-11-28 22:16:19,srv-linux,1,22,0,18,0,0,ALERTA
+2026-11-28 22:17:26,srv-linux,0,22,0,18,0,1,CRITICO
+2026-11-28 22:20:06,srv-linux,0,22,0,18,0,0,OK

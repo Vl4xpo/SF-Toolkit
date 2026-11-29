@@ -27,7 +27,7 @@
 #    ./scripts/sistema_monitoreo.sh --ayuda
 #
 #  Ajustes opcionales (en config/configuracion.env o al ejecutar):
-#    MONITOR_UMBRAL=80  MONITOR_CRITICO=90  MONITOR_FALLOS_IP=5
+#    MONITOR_UMBRAL=80  MONITOR_CRITICO=90  MONITOR_FALLOS_IP=3
 #    MONITOR_SERVICIOS="ssh cron"  MONITOR_LOG_AUTH=/var/log/auth.log
 #    Ejemplo: MONITOR_UMBRAL=70 ./scripts/sistema_monitoreo.sh
 #
@@ -68,7 +68,7 @@ fi
 
 UMBRAL="${MONITOR_UMBRAL:-80}"           # % para ALERTA
 CRITICO="${MONITOR_CRITICO:-90}"         # % para CRITICO
-FALLOS_IP="${MONITOR_FALLOS_IP:-5}"      # intentos fallidos por IP = fuerza bruta
+FALLOS_IP="${MONITOR_FALLOS_IP:-3}"      # intentos fallidos por IP = fuerza bruta
 SERVICIOS="${MONITOR_SERVICIOS:-ssh cron}"
 LOG_AUTH="${MONITOR_LOG_AUTH:-/var/log/auth.log}"
 LOG_SISTEMA="${MONITOR_LOG_SISTEMA:-/var/log/syslog}"
@@ -269,7 +269,7 @@ recolectar() {
     CUENTAS_BORRADAS=$(grep -cE "delete user '|userdel.*delete user" <<< "$auth" || true)
     CUENTAS_BLOQ=$(grep -cE "lock user|usermod.*lock" <<< "$auth" || true)
     # Intentos fallidos agrupados por IP  ->  "IP cantidad"
-    IPS=$(grep -E "Failed password|Invalid user" <<< "$auth" \
+    IPS=$(grep -E "Failed password" <<< "$auth" \
           | grep -oE "from ([0-9]{1,3}\.){3}[0-9]{1,3}" | awk '{print $2}' \
           | sort | uniq -c | sort -rn | awk '{print $2, $1}' || true)
     IPS_ATAQUE=$(awk -v u="$FALLOS_IP" '$2 >= u' <<< "$IPS" || true)

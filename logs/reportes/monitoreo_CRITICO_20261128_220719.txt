@@ -1,0 +1,43 @@
+╔══════════════════════════════════════════════════════════════════════════╗
+║            SF-TOOLKIT  ·  MONITOREO DEL SISTEMA  ·  22:07:19             ║
+╚══════════════════════════════════════════════════════════════════════════╝
+  Servidor: srv-linux          IP: 192.168.30.10    Usuario: alex
+  Sistema:  Ubuntu 26.04.1 LTS                   Encendido: 2 h, 49 min
+  Fecha:    28/11/2026 22:07:18                  Umbrales: alerta 80% · critico 90%
+
+┌─ RECURSOS ──────────────────────────────────────────────────────────────
+│ CPU            ░░░░░░░░░░░░░░░░░░░░░░░░░    1%  ● OK       2 nucleos · carga 0.00 0.01 0.00
+│ Memoria        █████░░░░░░░░░░░░░░░░░░░░   22%  ● OK       738 / 3350 MB
+│ Swap           ░░░░░░░░░░░░░░░░░░░░░░░░░    0%  ● OK       0 / 3861 MB
+└──────────────────────────────────────────────────────────────────────────
+
+┌─ DISCOS ────────────────────────────────────────────────────────────────
+│ /              ████░░░░░░░░░░░░░░░░░░░░░   18%  ● OK       7,9G / 48G
+│ /boot          ██░░░░░░░░░░░░░░░░░░░░░░░   11%  ● OK       183M / 2,0G
+└──────────────────────────────────────────────────────────────────────────
+
+┌─ SERVICIOS ─────────────────────────────────────────────────────────────
+│ ssh            ● ACTIVO 
+│ cron           ● ACTIVO 
+└──────────────────────────────────────────────────────────────────────────
+
+┌─ SEGURIDAD · EVENTOS NUEVOS EN LOGS ────────────────────────────────────
+│ Fuente: /var/log/auth.log
+│ Inicios de sesion correctos            0
+│ Inicios de sesion fallidos             6
+│ Intentos con usuario inexistente       3
+│ Contrasena de sudo incorrecta          0
+│ Errores graves del sistema             0
+│ Cuentas creadas / borradas / bloq.     0 / 0 / 0
+│ 
+│ ■ POSIBLE ATAQUE DE FUERZA BRUTA (>= 5 intentos por IP):
+│    127.0.0.1            6 intentos fallidos
+└──────────────────────────────────────────────────────────────────────────
+
+┌─ TOP 3 PROCESOS (CPU) ──────────────────────────────────────────────────
+│ PID 11113    bash                   CPU   0.7%   MEM   0.1%
+│ PID 1151     vmtoolsd               CPU   0.1%   MEM   0.3%
+│ PID 6269     kworker/0:0-eve        CPU   0.0%   MEM   0.0%
+└──────────────────────────────────────────────────────────────────────────
+
+  ESTADO GENERAL: ■ CRITICO    servicios caidos: 0 · eventos criticos: 1
