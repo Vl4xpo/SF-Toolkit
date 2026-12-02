@@ -2,6 +2,8 @@
 # Para evitar ya saben
 logs/*.log
 !logs/.gitkeep
+backups/*
+!backups/.gitkeep
 
 # Lo de local y temporal
 *.tmp
