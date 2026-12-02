@@ -28,8 +28,10 @@ y realizar el backup
 ```
 
 ### 2. sistema_monitoreo.sh
-
-
+El script sistema_monitoreo.sh supervisa los recursos del servidor (CPU, memoria, disco), verifica los servicios activos y analiza los registros de seguridad. Finalmente, genera un reporte con el estado del sistema.
+```
+bash scripts/sistema_monitoreo.sh
+```
 ### 3. crear-usuarios.sh
 Crear usuarios a partir de un esquema de JSON con *usuario* , *grupo* y *crear home*
 
